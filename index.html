@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Murii Confession - Nơi sẻ chia câu chuyện</title>
+    <meta name="description" content="Trang confession dành cho cộng đồng học tiếng Nhật và chia sẻ cuộc sống.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="main-sidebar">
+            <div class="sidebar-header">
+                <h2 class="sidebar-title">DANH MỤC</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="#"><i class="fa-solid fa-graduation-cap"></i> ÔN THI JLPT N1 <i class="fa-solid fa-chevron-right arrow"></i></a></li>
+                    <li><a href="#"><i class="fa-solid fa-graduation-cap"></i> ÔN THI JLPT N2 <i class="fa-solid fa-chevron-right arrow"></i></a></li>
+                    <li><a href="#"><i class="fa-solid fa-graduation-cap"></i> ÔN THI JLPT N3 <i class="fa-solid fa-chevron-right arrow"></i></a></li>
+                    <li><a href="#"><i class="fa-solid fa-graduation-cap"></i> ÔN THI JLPT N4 <i class="fa-solid fa-chevron-right arrow"></i></a></li>
+                    <li><a href="#"><i class="fa-solid fa-graduation-cap"></i> ÔN THI JLPT N5 <i class="fa-solid fa-chevron-right arrow"></i></a></li>
+                    <li><a href="#"><i class="fa-solid fa-file-pen"></i> ĐỀ THI MẪU JLPT <i class="fa-solid fa-chevron-right arrow"></i></a></li>
+                    <li><a href="#"><i class="fa-solid fa-book-open"></i> TÀI LIỆU KAIWA <i class="fa-solid fa-chevron-right arrow"></i></a></li>
+                    <li><a href="#"><i class="fa-solid fa-language"></i> LUYỆN THI TOEIC <i class="fa-solid fa-chevron-right arrow"></i></a></li>
+                    <li><a href="#"><i class="fa-solid fa-newspaper"></i> BÀI VIẾT HAY <i class="fa-solid fa-chevron-right arrow"></i></a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-bottom">
+                <a href="#" class="bookshelf-link">KHO SÁCH HAY <i class="fa-solid fa-chevron-right arrow"></i></a>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="content-header">
+                <div class="header-left">
+                    <h1 class="main-title">Confession</h1>
+                </div>
+                <div class="header-center">
+                    <div class="filter-tabs">
+                        <button class="tab-btn active" id="tab-newest">Mới nhất</button>
+                        <button class="tab-btn" id="tab-trending">Được quan tâm</button>
+                        <button class="tab-btn" id="tab-most-comment">Nhiều bình luận</button>
+                    </div>
+                </div>
+                <div class="header-right">
+                    <a href="#" class="view-all">Xem tất cả <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </header>
+
+            <!-- Confessions Grid -->
+            <section class="confessions-grid" id="confessions-list">
+                <!-- Card 1 -->
+                <article class="confession-card">
+                    <div class="card-header">
+                        <img src="assets/avatar1.webp" alt="User Avatar" class="user-avatar">
+                        <div class="user-info">
+                            <div class="user-name-row">
+                                <span class="user-name">Confession #19</span>
+                                <span class="badge anonymous"><i class="fa-solid fa-user-secret"></i> Ẩn danh</span>
+                            </div>
+                            <span class="post-time">13 ngày trước</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="post-content">Tìm đồng đội làm chung đề thi JLPT N3 Từ Vựng Goi...<br>
+                        1) Cấp độ: JLPT N3 Goi Kanji 12/2021<br>
+                        2) Thời gian: 3/5/2026 21:00 (Giờ Nhật), 19:00 (Giờ VN)...</p>
+                        <a href="#" class="read-more">Xem thêm</a>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag purple">#Tìm đối thủ thách đấu</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="reactions">
+                            <span class="reaction-item"><i class="fa-solid fa-heart heart"></i> 3</span>
+                            <span class="reaction-item"><i class="fa-solid fa-face-smile smile"></i> 0</span>
+                            <span class="reaction-item"><i class="fa-solid fa-face-laugh laugh"></i> 0</span>
+                            <span class="reaction-item"><i class="fa-solid fa-face-sad-tear sad"></i> 0</span>
+                        </div>
+                        <div class="post-stats">
+                            <span class="stat-item"><i class="fa-regular fa-comment"></i> 4</span>
+                            <span class="stat-item"><i class="fa-regular fa-bookmark"></i></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="confession-card">
+                    <div class="card-header">
+                        <img src="assets/avatar2.webp" alt="User Avatar" class="user-avatar">
+                        <div class="user-info">
+                            <div class="user-name-row">
+                                <span class="user-name">Confession #18</span>
+                                <span class="badge anonymous"><i class="fa-solid fa-user-secret"></i> Ẩn danh</span>
+                            </div>
+                            <span class="post-time">14 ngày trước</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="post-content">Công ty mình có một truyền thống rất hay: <br>
+                        Ai cũng bận. Nhưng không ai biết người khác bận cái gì. <br>
+                        Sáng mở máy: "deadline dí rồi"...</p>
+                        <a href="#" class="read-more">Xem thêm</a>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag purple">#Drama công sở</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="reactions">
+                            <span class="reaction-item"><i class="fa-solid fa-heart heart"></i> 2</span>
+                            <span class="reaction-item"><i class="fa-solid fa-face-smile smile"></i> 1</span>
+                            <span class="reaction-item"><i class="fa-solid fa-face-laugh laugh"></i> 3</span>
+                            <span class="reaction-item"><i class="fa-solid fa-face-sad-tear sad"></i> 0</span>
+                        </div>
+                        <div class="post-stats">
+                            <span class="stat-item"><i class="fa-regular fa-comment"></i> 3</span>
+                            <span class="stat-item"><i class="fa-regular fa-bookmark"></i></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="confession-card">
+                    <div class="card-header">
+                        <img src="assets/avatar3.webp" alt="User Avatar" class="user-avatar">
+                        <div class="user-info">
+                            <div class="user-name-row">
+                                <span class="user-name">Confession #17</span>
+                                <span class="badge anonymous"><i class="fa-solid fa-user-secret"></i> Ẩn danh</span>
+                            </div>
+                            <span class="post-time">14 ngày trước</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="post-content">Hôm nay mình phát hiện ra mình ngu một cách có hệ thống. <br>
+                        Đi làm, thấy sếp đứng sau lưng, mình mở Excel lên giả vờ làm việc. <br>
+                        Mở nhầm file "Kế hoạch nghỉ việc 2026.xlsx"...</p>
+                        <a href="#" class="read-more">Xem thêm</a>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag purple">#Drama công sở</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="reactions">
+                            <span class="reaction-item"><i class="fa-solid fa-heart heart"></i> 1</span>
+                            <span class="reaction-item"><i class="fa-solid fa-face-smile smile"></i> 1</span>
+                            <span class="reaction-item"><i class="fa-solid fa-face-laugh laugh"></i> 3</span>
+                            <span class="reaction-item"><i class="fa-solid fa-face-sad-tear sad"></i> 2</span>
+                        </div>
+                        <div class="post-stats">
+                            <span class="stat-item"><i class="fa-regular fa-comment"></i> 0</span>
+                            <span class="stat-item"><i class="fa-regular fa-bookmark"></i></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="confession-card">
+                    <div class="card-header">
+                        <img src="assets/avatar4.webp" alt="User Avatar" class="user-avatar">
+                        <div class="user-info">
+                            <div class="user-name-row">
+                                <span class="user-name">Confession #16</span>
+                                <span class="badge anonymous"><i class="fa-solid fa-user-secret"></i> Ẩn danh</span>
+                            </div>
+                            <span class="post-time">14 ngày trước</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="post-content">Có những người, bước vào cuộc đời mình rất nhẹ. Nhẹ đến mức đi luôn cũng nhẹ. Không cãi vã, không nói lời chia tay. Chỉ là một ngày bỗng dưng không còn nhắn tin nữa....</p>
+                        <a href="#" class="read-more">Xem thêm</a>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag purple">#Tình yêu thất bại</span>
+                        <span class="tag purple">#Crush & bí mật</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="reactions">
+                            <span class="reaction-item"><i class="fa-solid fa-heart heart"></i> 1</span>
+                            <span class="reaction-item"><i class="fa-solid fa-face-smile smile"></i> 2</span>
+                            <span class="reaction-item"><i class="fa-solid fa-face-laugh laugh"></i> 3</span>
+                            <span class="reaction-item"><i class="fa-solid fa-face-sad-tear sad"></i> 1</span>
+                        </div>
+                        <div class="post-stats">
+                            <span class="stat-item"><i class="fa-regular fa-comment"></i> 0</span>
+                            <span class="stat-item"><i class="fa-regular fa-bookmark"></i></span>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Categories Footer -->
+            <section class="bottom-categories">
+                <div class="category-scroll">
+                    <div class="cat-item">
+                        <div class="cat-icon-wrapper"><img src="assets/cat1.webp" alt="Category Icon"></div>
+                        <div class="cat-info">
+                            <span class="cat-name">#Tìm đối thủ th...</span>
+                            <span class="cat-count">1 BÀI VIẾT</span>
+                        </div>
+                    </div>
+                    <div class="cat-item">
+                        <div class="cat-icon-wrapper"><img src="assets/cat2.webp" alt="Category Icon"></div>
+                        <div class="cat-info">
+                            <span class="cat-name">#Crush & bí mật</span>
+                            <span class="cat-count">2 BÀI VIẾT</span>
+                        </div>
+                    </div>
+                    <div class="cat-item">
+                        <div class="cat-icon-wrapper"><img src="assets/cat3.webp" alt="Category Icon"></div>
+                        <div class="cat-info">
+                            <span class="cat-name">#Chuyện linh tinh</span>
+                            <span class="cat-count">2 BÀI VIẾT</span>
+                        </div>
+                    </div>
+                    <div class="cat-item">
+                        <div class="cat-icon-wrapper"><img src="assets/cat4.webp" alt="Category Icon"></div>
+                        <div class="cat-info">
+                            <span class="cat-name">#Việc làm tại nhật</span>
+                            <span class="cat-count">0 BÀI VIẾT</span>
+                        </div>
+                    </div>
+                    <div class="cat-item">
+                        <div class="cat-icon-wrapper"><img src="assets/cat5.webp" alt="Category Icon"></div>
+                        <div class="cat-info">
+                            <span class="cat-name">#Cuộc sống bên ...</span>
+                            <span class="cat-count">0 BÀI VIẾT</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-toggle" id="menu-toggle">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
